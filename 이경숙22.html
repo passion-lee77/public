@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>이경숙 | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+max-width:100%;
+}
+
+html{
+scroll-behavior:smooth;
+overflow-x:hidden;
+}
+
+body{
+font-family:'Playfair Display', Georgia, serif;
+background:#f6f0e7;
+color:#5a4c3d;
+overflow-x:hidden;
+line-height:1.7;
+}
+
+.container{
+width:92%;
+max-width:1200px;
+margin:auto;
+}
+
+/* NAV */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:45px 0;
+border-bottom:1px solid #d9ccbb;
+}
+
+.logo h1{
+font-size:48px;
+font-weight:700;
+letter-spacing:2px;
+}
+
+.logo p{
+margin-top:10px;
+font-size:18px;
+color:#8f7f6d;
+}
+
+.menu{
+display:flex;
+gap:35px;
+}
+
+.menu a{
+text-decoration:none;
+color:#5a4c3d;
+font-size:14px;
+letter-spacing:2px;
+transition:.3s;
+}
+
+.menu a:hover{
+color:#ba9770;
+}
+
+/* HERO */
+
+.banner{
+margin-top:45px;
+background:#fffdf9;
+border-radius:30px;
+padding:35px;
+display:flex;
+align-items:center;
+gap:30px;
+box-shadow:
+0 10px 30px rgba(0,0,0,.05);
+}
+
+.profile-img{
+
+width:120px;
+height:120px;
+
+border-radius:50%;
+
+background:
+linear-gradient(
+135deg,
+#e5d9ca,
+#f6f0e7
+);
+
+display:flex;
+align-items:center;
+justify-content:center;
+
+font-size:13px;
+color:#7f7160;
+flex-shrink:0;
+}
+
+.profile-info{
+
+display:flex;
+flex-wrap:wrap;
+gap:25px;
+font-size:15px;
+color:#6d5d4c;
+}
+
+/* section */
+
+section{
+padding:85px 0;
+}
+
+.section-title{
+
+font-size:34px;
+margin-bottom:45px;
+position:relative;
+padding-left:20px;
+}
+
+.section-title:before{
+
+content:"";
+
+position:absolute;
+
+left:0;
+top:8px;
+
+height:35px;
+width:5px;
+
+background:#b49472;
+border-radius:10px;
+
+}
+
+/* about */
+
+.about{
+
+background:white;
+
+padding:35px;
+
+border-radius:25px;
+
+box-shadow:
+0 5px 20px rgba(0,0,0,.04);
+
+font-size:18px;
+}
+
+/* timeline */
+
+.timeline{
+
+position:relative;
+padding-left:40px;
+
+}
+
+.timeline:before{
+
+content:"";
+
+position:absolute;
+
+left:155px;
+top:0;
+
+width:2px;
+height:100%;
+
+background:#d4c4b3;
+
+}
+
+.item{
+
+display:flex;
+margin-bottom:55px;
+position:relative;
+
+}
+
+.year{
+
+width:120px;
+text-align:right;
+
+padding-right:30px;
+
+font-size:20px;
+font-weight:bold;
+color:#8f7f6d;
+
+}
+
+.dot{
+
+width:18px;
+height:18px;
+
+background:#b49472;
+border-radius:50%;
+
+position:relative;
+
+left:26px;
+
+margin-top:10px;
+
+z-index:2;
+
+}
+
+.content{
+
+margin-left:55px;
+
+background:white;
+
+padding:25px;
+
+border-radius:18px;
+
+box-shadow:
+0 5px 15px rgba(0,0,0,.05);
+
+flex:1;
+}
+
+.content h3{
+
+margin-bottom:8px;
+font-size:22px;
+}
+
+.content p{
+color:#8f7f6d;
+}
+
+/* contact */
+
+.contact{
+
+background:white;
+padding:35px;
+border-radius:25px;
+
+box-shadow:
+0 5px 15px rgba(0,0,0,.05);
+}
+
+.contact p{
+margin-bottom:12px;
+font-size:17px;
+}
+
+/* footer */
+
+footer{
+
+text-align:center;
+
+padding:40px 0;
+
+margin-top:40px;
+
+border-top:1px solid #d9ccbb;
+
+font-size:14px;
+color:#8f7f6d;
+}
+
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+.container{
+width:94%;
+}
+
+nav{
+
+flex-direction:column;
+
+text-align:center;
+
+padding:30px 0;
+
+gap:20px;
+}
+
+.logo h1{
+font-size:34px;
+}
+
+.logo p{
+font-size:15px;
+}
+
+.menu{
+
+flex-direction:column;
+
+gap:15px;
+}
+
+.menu a{
+font-size:13px;
+}
+
+.banner{
+
+flex-direction:column;
+
+text-align:center;
+
+padding:25px;
+}
+
+.profile-img{
+
+width:95px;
+height:95px;
+}
+
+.profile-info{
+
+flex-direction:column;
+gap:10px;
+
+font-size:14px;
+}
+
+section{
+
+padding:55px 0;
+}
+
+.section-title{
+
+font-size:26px;
+margin-bottom:30px;
+}
+
+.about{
+
+padding:25px;
+font-size:15px;
+}
+
+.timeline{
+padding-left:0;
+}
+
+.timeline:before{
+display:none;
+}
+
+.item{
+
+flex-direction:column;
+gap:10px;
+}
+
+.year{
+
+width:auto;
+text-align:left;
+padding-right:0;
+font-size:16px;
+}
+
+.dot{
+
+left:0;
+margin-top:0;
+}
+
+.content{
+
+margin-left:0;
+
+padding:18px;
+}
+
+.content h3{
+font-size:18px;
+}
+
+.content p{
+font-size:14px;
+}
+
+.contact{
+
+padding:25px;
+}
+
+.contact p{
+font-size:14px;
+}
+
+footer{
+font-size:12px;
+padding:30px 0;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<nav>
+
+<div class="logo">
+<h1>이경숙</h1>
+<p>공감디자인</p>
+</div>
+
+<div class="menu">
+<a href="#about">ABOUT</a>
+<a href="#experience">EXPERIENCE</a>
+<a href="#education">EDUCATION</a>
+<a href="#contact">CONTACT</a>
+</div>
+
+</nav>
+
+
+<div class="banner">
+
+<div class="profile-img">
+PHOTO
+</div>
+
+<div class="profile-info">
+<div><strong>이경숙</strong></div>
+<div>📱 010-2455-0452</div>
+<div>📍 광주남구</div>
+<div>✉ ok6520452@naver.com</div>
+</div>
+
+</div>
+
+
+<section id="about">
+
+<h2 class="section-title">
+ABOUT
+</h2>
+
+<div class="about">
+
+안녕하세요. 공감디자인에서 활동 중인 이경숙입니다.<br><br>
+
+사람과 감정을 연결하는 따뜻한 디자인을 지향하며,
+실용성과 감성을 함께 담아내는 작업을 중요하게 생각합니다.
+
+</div>
+
+</section>
+
+
+<section id="experience">
+
+<h2 class="section-title">
+WORK HISTORY
+</h2>
+
+<div class="timeline">
+
+<div class="item">
+
+<div class="year">
+현재
+</div>
+
+<div class="dot"></div>
+
+<div class="content">
+
+<h3>공감디자인</h3>
+
+<p>디자인 업무</p>
+
+</div>
+
+</div>
+
+<div class="item">
+
+<div class="year">
+1972
+</div>
+
+<div class="dot"></div>
+
+<div class="content">
+
+<h3>이경숙</h3>
+
+<p>출생</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<section id="education">
+
+<h2 class="section-title">
+EDUCATION
+</h2>
+
+<div class="timeline">
+
+<div class="item">
+
+<div class="year">
+대학교
+</div>
+
+<div class="dot"></div>
+
+<div class="content">
+
+<h3>조선대학교</h3>
+
+<p>최종 학력</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<section id="contact">
+
+<h2 class="section-title">
+CONTACT
+</h2>
+
+<div class="contact">
+
+<p><strong>이름 :</strong> 이경숙</p>
+<p><strong>성별 :</strong> 여성</p>
+<p><strong>출생 :</strong> 1972</p>
+<p><strong>거주지 :</strong> 광주남구</p>
+<p><strong>연락처 :</strong> 010-2455-0452</p>
+<p><strong>이메일 :</strong> ok6520452@naver.com</p>
+
+</div>
+
+</section>
+
+
+<footer>
+© 2026 Lee Kyung Sook Portfolio. All Rights Reserved.
+</footer>
+
+</div>
+
+<script>
+document.querySelectorAll("a").forEach(link=>{
+
+link.addEventListener("click",e=>{
+
+const target=link.getAttribute("href");
+
+if(target.startsWith("#")){
+
+e.preventDefault();
+
+document.querySelector(target)
+.scrollIntoView({
+behavior:"smooth"
+});
+
+}
+
+});
+
+});
+</script>
+
+</body>
+</html>
